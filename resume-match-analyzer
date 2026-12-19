@@ -1,7 +1,0 @@
-resume-match-analyzer/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── LICENSE
-└── .gitignore
